@@ -17,9 +17,9 @@
 ```text
 PLAYER 1 ─ Joaquim
  ├─ Classe ........ Desenvolvedor C# / .NET
- ├─ Em treino ..... Front-end (HTML · CSS · JavaScript)
+ ├─ Masterizado ..... Front-end (HTML · CSS · JavaScript)
  ├─ Missão ........ Criar software limpo, útil e bonito
- └─ Buff ativo .... ♪ jazz   ☕ café
+ └─ Buff ativo .... ♪ music   ☕ café
 ```
 
 ## 🛠️ Skill Tree
@@ -33,7 +33,7 @@ PLAYER 1 ─ Joaquim
 | Ramo | Habilidades | Status |
 |:--|:--|:--|
 | ⚔️ **Back-end** | C# · .NET | `main` |
-| 🎨 **Front-end** | HTML · CSS · JavaScript | `em evolução` |
+| 🎨 **Front-end** | HTML · CSS · JavaScript | `dominado` |
 | 🧰 **Inventário** | Git · GitHub · Visual Studio · VS Code | `equipado` |
 
 ## 📊 Scoreboard
