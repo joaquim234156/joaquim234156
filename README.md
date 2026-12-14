@@ -40,8 +40,8 @@ PLAYER 1 ─ Joaquim
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&rank_icon=github" alt="Stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Linguagens"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=joaquim234156&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&rank_icon=github" alt="Stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaquim234156&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Linguagens"/>
 
 </div>
 
@@ -49,9 +49,9 @@ PLAYER 1 ─ Joaquim
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man das contribuições" src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaquim234156/joaquim234156/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joaquim234156/joaquim234156/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man das contribuições" src="https://raw.githubusercontent.com/joaquim234156/joaquim234156/output/pacman-contribution-graph-dark.svg">
 </picture>
 </div>
 
@@ -59,15 +59,15 @@ PLAYER 1 ─ Joaquim
 
 | # | Quest | Stack | Link |
 |:-:|:--|:--|:-:|
-| 01 | **EduAssess** — plataforma estudantil | C# · .NET | [▶ abrir](LINK_DO_REPO) |
-| 02 | **PROJETO 2** — descrição curta | tecnologias | [▶ abrir](LINK_DO_REPO) |
+| 01 | **EduAssess** — plataforma estudantil | C# · .NET | [▶ abrir](https://github.com/joaquim234156/EduAssess) |
+| 02 | **Xadrez** — jogo de xadrez | C# | [▶ abrir](https://github.com/joaquim234156/Xadrez-em-CSharp) |
 
 ## 📡 Multiplayer
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](SEU_LINKEDIN)
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU@EMAIL.COM)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaquim-bismarck-942556370/)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaquimbismarck23@gmail.com)
 
 `☕ pega um café e vamos construir algo juntos ♪`
 
