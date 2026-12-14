@@ -19,7 +19,7 @@ PLAYER 1 ─ Joaquim
  ├─ Classe ........ Desenvolvedor C# / .NET
  ├─ Masterizado ..... Front-end (HTML · CSS · JavaScript)
  ├─ Missão ........ Criar software limpo, útil e bonito
- └─ Buff ativo .... ♪ music   ☕ café
+ └─ Buff ativo .... ♪ music   ☕ coffe
 ```
 
 ## 🛠️ Skill Tree
