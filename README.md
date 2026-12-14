@@ -1,16 +1,23 @@
-## Hi there 👋
+<h1 align="center">Olá, eu sou o Joaquim 👋</h1>
+<p align="center">Desenvolvedor em formação • C# • Front-end</p>
 
-<!--
-**joaquim234156/joaquim234156** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Sobre mim
+- 🔭 Trabalhando em projetos em C# e Flask
+- 🌱 Estudando front-end para dar vida aos meus projetos
+- 🇧🇷 Brasileiro, em busca de crescer no mercado dev
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologias
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,flask,html,css,js,git" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Projetos em destaque
+- **[EduAssess](link)**: plataforma estudantil em C#
+- **[FLF Controle](link)**: controle de periféricos com Flask
+
+## 📊 Estatísticas
+![Stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight)
+
+## 📫 Contato
+- LinkedIn: [seu-link](link)
+- E-mail: seu@email.com
