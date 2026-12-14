@@ -1,50 +1,73 @@
-<img src="assets/banner.svg" width="100%" alt="Joaquim - C# Developer"/>
-
 <div align="center">
 
-![C#](https://img.shields.io/badge/C%23-e60012?style=for-the-badge&logo=csharp&logoColor=white&labelColor=0a0a0a)
-![.NET](https://img.shields.io/badge/.NET-e60012?style=for-the-badge&logo=dotnet&logoColor=white&labelColor=0a0a0a)
-![Front-end](https://img.shields.io/badge/FRONT--END-estudando-ffffff?style=for-the-badge&labelColor=0a0a0a)
-![Brasil](https://img.shields.io/badge/BRASIL-🇧🇷-ffffff?style=for-the-badge&labelColor=0a0a0a)
+<img src="assets/title.svg" width="100%" alt="Joaquim — Desenvolvedor C# e .NET"/>
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 </div>
 
-<img src="assets/perfil.svg" width="100%" alt="Perfil"/>
+<img src="assets/arcade.svg" width="100%" alt="Faixa arcade"/>
+
+## 🕹️ Player Profile
 
 ```text
- ▶ JOAQUIM
-   ├─ função ........ Desenvolvedor C# / .NET
-   ├─ estudando ..... Front-end (HTML, CSS, JavaScript)
-   ├─ objetivo ...... Crescer no mercado dev
-   ├─ trilha ........ ♪ jazz tranquilo ao fundo
-   └─ combustível ... ☕ café, sempre
+PLAYER 1 ─ Joaquim
+ ├─ Classe ........ Desenvolvedor C# / .NET
+ ├─ Em treino ..... Front-end (HTML · CSS · JavaScript)
+ ├─ Missão ........ Criar software limpo, útil e bonito
+ └─ Buff ativo .... ♪ jazz   ☕ café
 ```
 
-<img src="assets/skills.svg" width="100%" alt="Skills"/>
-
-| Área | Tecnologias | Nível |
-|:--|:--|:--|
-| **Back-end** | C# · .NET | ▰▰▰▰▱ |
-| **Front-end** | HTML · CSS · JavaScript | ▰▰▱▱▱ |
-| **Ferramentas** | Git · GitHub · Visual Studio · VS Code | ▰▰▰▱▱ |
+## 🛠️ Skill Tree
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js,git,github,visualstudio,vscode&theme=dark" alt="skills"/>
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js,git,github,visualstudio,vscode&theme=dark" alt="Skills"/>
+
 </div>
 
-<img src="assets/missoes.svg" width="100%" alt="Missões"/>
+| Ramo | Habilidades | Status |
+|:--|:--|:--|
+| ⚔️ **Back-end** | C# · .NET | `main` |
+| 🎨 **Front-end** | HTML · CSS · JavaScript | `em evolução` |
+| 🧰 **Inventário** | Git · GitHub · Visual Studio · VS Code | `equipado` |
 
-| # | Missão | Stack | Status |
-|:-:|:--|:--|:--|
-| 01 | **[EduAssess](LINK_DO_REPO)** — plataforma estudantil | C# · .NET | 🔴 em andamento |
-| 02 | **[PROJETO 2](LINK_DO_REPO)** — descrição curta | tecnologias | 🔴 em andamento |
-
-<img src="assets/contato.svg" width="100%" alt="Contato"/>
+## 📊 Scoreboard
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-e60012?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a)](SEU_LINKEDIN)
-[![E-mail](https://img.shields.io/badge/E--MAIL-ffffff?style=for-the-badge&logo=gmail&logoColor=e60012&labelColor=0a0a0a)](mailto:SEU@EMAIL.COM)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&rank_icon=github" alt="Stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Linguagens"/>
+
+</div>
+
+## 👻 Contribuições (Pac-Man)
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man das contribuições" src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/pacman-contribution-graph-dark.svg">
+</picture>
+</div>
+
+## 🎯 Quests (Projetos)
+
+| # | Quest | Stack | Link |
+|:-:|:--|:--|:-:|
+| 01 | **EduAssess** — plataforma estudantil | C# · .NET | [▶ abrir](LINK_DO_REPO) |
+| 02 | **PROJETO 2** — descrição curta | tecnologias | [▶ abrir](LINK_DO_REPO) |
+
+## 📡 Multiplayer
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](SEU_LINKEDIN)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU@EMAIL.COM)
 
 `☕ pega um café e vamos construir algo juntos ♪`
 
