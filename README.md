@@ -1,130 +1,51 @@
-<!-- Troque SEU_USUARIO pelo seu usuário do GitHub em todos os lugares -->
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=PLAYER%20ONE&fontSize=70&fontColor=00f5d4&animation=fadeIn&fontAlignY=38&desc=Joaquim%20%E2%80%A2%20Dev%20C%23%20%26%20Front-end&descAlignY=60&descSize=20" width="100%" alt="banner"/>
+<img src="assets/banner.svg" width="100%" alt="Joaquim - C# Developer"/>
 
 <div align="center">
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=800&color=00F5D4&center=true&vCenter=true&width=700&lines=%3E+Carregando+perfil...;%3E+Classe%3A+Desenvolvedor+C%23;%3E+Subclasse%3A+Front-end+Mage;%3E+Status%3A+Upando+todo+dia+%E2%9A%94%EF%B8%8F" alt="Typing SVG" />
-</a>
-
-<br/>
-
-![Level](https://img.shields.io/badge/LEVEL-DEV_EM_ASCENS%C3%83O-00f5d4?style=for-the-badge&labelColor=0f0c29)
-![Class](https://img.shields.io/badge/CLASSE-C%23_%2F_.NET-9b5de5?style=for-the-badge&labelColor=0f0c29)
-![Quest](https://img.shields.io/badge/QUEST_ATUAL-FRONT--END-f15bb5?style=for-the-badge&labelColor=0f0c29)
-![Region](https://img.shields.io/badge/SERVER-BRASIL_%F0%9F%87%A7%F0%9F%87%B7-fee440?style=for-the-badge&labelColor=0f0c29)
+![C#](https://img.shields.io/badge/C%23-e60012?style=for-the-badge&logo=csharp&logoColor=white&labelColor=0a0a0a)
+![.NET](https://img.shields.io/badge/.NET-e60012?style=for-the-badge&logo=dotnet&logoColor=white&labelColor=0a0a0a)
+![Front-end](https://img.shields.io/badge/FRONT--END-estudando-ffffff?style=for-the-badge&labelColor=0a0a0a)
+![Brasil](https://img.shields.io/badge/BRASIL-🇧🇷-ffffff?style=for-the-badge&labelColor=0a0a0a)
 
 </div>
 
----
-
-## 🎮 FICHA DO PERSONAGEM
+<img src="assets/perfil.svg" width="100%" alt="Perfil"/>
 
 ```text
-╔══════════════════════════════════════════════╗
-║  NOME ........ Joaquim                       ║
-║  CLASSE ...... Desenvolvedor C# / .NET       ║
-║  SUBCLASSE ... Front-end (em treinamento)    ║
-║  ARMA ........ Visual Studio / VS Code       ║
-║  MISSÃO ...... Construir software que importa║
-║  PODER ....... Transformar bugs em features  ║
-╚══════════════════════════════════════════════╝
+ ▶ JOAQUIM
+   ├─ função ........ Desenvolvedor C# / .NET
+   ├─ estudando ..... Front-end (HTML, CSS, JavaScript)
+   ├─ objetivo ...... Crescer no mercado dev
+   ├─ trilha ........ ♪ jazz tranquilo ao fundo
+   └─ combustível ... ☕ café, sempre
 ```
 
-- 🔭 **Missão atual:** evoluindo projetos em C# e Flask
-- 🌱 **Treinando:** HTML, CSS, JavaScript e UI/UX
-- 🎯 **Objetivo:** crescer no mercado e entregar produtos de qualidade
-- 💬 **Fale comigo sobre:** C#, .NET, Python/Flask, automação, front-end
+<img src="assets/skills.svg" width="100%" alt="Skills"/>
 
----
+| Área | Tecnologias | Nível |
+|:--|:--|:--|
+| **Back-end** | C# · .NET | ▰▰▰▰▱ |
+| **Front-end** | HTML · CSS · JavaScript | ▰▰▱▱▱ |
+| **Ferramentas** | Git · GitHub · Visual Studio · VS Code | ▰▰▰▱▱ |
 
-## 🌳 ÁRVORE DE HABILIDADES
+<div align="center">
+<img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js,git,github,visualstudio,vscode&theme=dark" alt="skills"/>
+</div>
+
+<img src="assets/missoes.svg" width="100%" alt="Missões"/>
+
+| # | Missão | Stack | Status |
+|:-:|:--|:--|:--|
+| 01 | **[EduAssess](LINK_DO_REPO)** — plataforma estudantil | C# · .NET | 🔴 em andamento |
+| 02 | **[PROJETO 2](LINK_DO_REPO)** — descrição curta | tecnologias | 🔴 em andamento |
+
+<img src="assets/contato.svg" width="100%" alt="Contato"/>
 
 <div align="center">
 
-**⚔️ Ataque principal**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-e60012?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a)](SEU_LINKEDIN)
+[![E-mail](https://img.shields.io/badge/E--MAIL-ffffff?style=for-the-badge&logo=gmail&logoColor=e60012&labelColor=0a0a0a)](mailto:SEU@EMAIL.COM)
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,python,flask&theme=dark" />
-
-**🎨 Magia de interface**
-
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
-
-**🧰 Inventário**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,sqlite&theme=dark" />
+`☕ pega um café e vamos construir algo juntos ♪`
 
 </div>
-
----
-
-## 📜 MISSÕES (PROJETOS)
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏫 EduAssess</h3>
-      <p>Plataforma estudantil desenvolvida em C#.</p>
-      <p><img src="https://img.shields.io/badge/C%23-9b5de5?style=flat-square&logo=csharp&logoColor=white"/> <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white"/></p>
-      <p>🏅 <b>Dificuldade:</b> ★★★★☆</p>
-      <a href="LINK_DO_REPO_EDUASSESS">▶ Ver missão</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🖱️ FLF Controle</h3>
-      <p>Controle de periféricos com interface web em Flask.</p>
-      <p><img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/></p>
-      <p>🏅 <b>Dificuldade:</b> ★★★☆☆</p>
-      <a href="LINK_DO_REPO_FLF">▶ Ver missão</a>
-    </td>
-  </tr>
-</table>
-
----
-
-## 📊 ATRIBUTOS DO JOGADOR
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f5d4&icon_color=f15bb5&text_color=ffffff" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f5d4&text_color=ffffff" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=tokyonight&hide_border=true&background=0f0c29&ring=f15bb5&fire=00f5d4&currStreakLabel=00f5d4" />
-
-</div>
-
----
-
-## 🏆 CONQUISTAS
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SEU_USUARIO&theme=onedark&no-frame=true&no-bg=true&row=1&column=7" />
-</div>
-
----
-
-## 🐍 SNAKE GAME (CONTRIBUIÇÕES)
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-snake-dark.svg" alt="snake" />
-</div>
-
----
-
-## 📡 CONECTE-SE (MULTIPLAYER)
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](SEU_LINKEDIN)
-[![Gmail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU@EMAIL.COM)
-[![Portfolio](https://img.shields.io/badge/Portf%C3%B3lio-00f5d4?style=for-the-badge&logo=googlechrome&logoColor=0f0c29)](SEU_PORTFOLIO)
-
-<br/>
-
-`>> PRESS START TO COLLABORATE <<`
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="footer"/>
