@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320">
+  <rect width="1000" height="320" fill="#0a0a0a"/>
+  <polygon points="0,0 620,0 520,320 0,320" fill="#e60012"/>
+  <polygon points="0,0 560,0 470,320 0,320" fill="#0a0a0a" opacity="0.18"/>
+  <polygon points="640,0 1000,0 1000,320 540,320" fill="#ffffff"/>
+  <polygon points="700,0 1000,0 1000,320 610,320" fill="#0a0a0a"/>
+  <polygon points="40,40 400,40 380,112 20,112" fill="#0a0a0a"/>
+  <text x="54" y="96" font-family="Impact, 'Arial Black', sans-serif" font-size="52" fill="#ffffff" font-style="italic" letter-spacing="3">JOAQUIM</text>
+  <polygon points="40,130 520,130 505,200 25,200" fill="#ffffff"/>
+  <text x="52" y="180" font-family="Impact, 'Arial Black', sans-serif" font-size="46" fill="#e60012" font-style="italic" letter-spacing="2">C# DEVELOPER</text>
+  <text x="44" y="250" font-family="'Courier New', monospace" font-size="20" fill="#ffffff" letter-spacing="2">♪ jazz   ☕ café   &lt;/&gt; código</text>
+  <text x="44" y="285" font-family="'Courier New', monospace" font-size="15" fill="#ffffff" opacity="0.8" letter-spacing="3">TAKE YOUR TIME.</text>
+  <polygon points="760,60 960,60 940,120 740,120" fill="#e60012"/>
+  <text x="770" y="102" font-family="Impact, 'Arial Black', sans-serif" font-size="34" fill="#ffffff" font-style="italic">LEBLANC</text>
+  <text x="760" y="170" font-family="Impact, 'Arial Black', sans-serif" font-size="30" fill="#ffffff" font-style="italic">DEV CAFÉ</text>
+  <text x="760" y="205" font-family="'Courier New', monospace" font-size="14" fill="#ffffff" opacity="0.7">aberto o dia todo</text>
+</svg>
